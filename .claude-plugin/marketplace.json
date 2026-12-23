@@ -7,7 +7,7 @@
       "name": "bobbin",
       "source": {
         "source": "git-subdir",
-        "url": "bandii/bobbin",
+        "url": "https://github.com/bandii/bobbin.git",
         "path": "plugin",
         "ref": "v0.1.1"
       },
